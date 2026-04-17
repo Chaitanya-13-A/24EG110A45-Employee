@@ -5,7 +5,7 @@ function ListOfEmps() {
 
   useEffect(() => {
     async function fetchEmps() {
-      let res = await fetch("http://localhost:4000/employee/getallemployees");
+      let res = await fetch("https://two4eg110a45-backend-employee.onrender.com/emp-api/employees");
       let data = await res.json();
       setEmps(data);
     }

@@ -35,7 +35,7 @@ function ListOfEmps() {
 
   const deleteEmployee=async(id)=>{
     try{
-      let res=await axios.delete(`http://localhost:4000/emp-api/employees/${id}`);
+      let res=await axios.delete(`https://two4eg110a45-backend-employee.onrender.com/emp-api/employees/${id}`);
       if(res.status===200){
         getEmps(); //to get the updated list of employees after deletion
       }
@@ -46,7 +46,7 @@ function ListOfEmps() {
   }
 
   async function getEmps() {
-      let res = await axios.get("http://localhost:4000/emp-api/employees");
+      let res = await axios.get("https://two4eg110a45-backend-employee.onrender.com/emp-api/employees");
       if (res.status === 200) {
         let resObj = res.data;
         setEmps(resObj.payload);

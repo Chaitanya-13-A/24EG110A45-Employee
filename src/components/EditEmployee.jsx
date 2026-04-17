@@ -29,7 +29,7 @@ function EditEmployee() {
   const saveEditedEmployee = async (modifiedEmpObj) => {
     try {
       const res = await axios.put(
-        `http://localhost:4000/emp-api/employees/${state._id}`,
+        `https://two4eg110a45-backend-employee.onrender.com/emp-api/employees/${state._id}`,
         modifiedEmpObj
       );
 
